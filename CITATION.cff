@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below. Please also cite the emp-toolkit it is based on (see references)."
+type: software
+title: "Authenticated Private Function Evaluation (APFE)"
+authors:
+  - family-names: Filipp
+    given-names: Jan
+repository-code: "https://github.com/encryptogroup/APFE"
+url: "https://github.com/encryptogroup/APFE"
+license: MIT
+keywords:
+  - secure multi-party computation
+  - private function evaluation
+  - garbled circuits
+preferred-citation:
+  type: conference-paper
+  title: "Authenticated Private Function Evaluation"
+  authors:
+    - family-names: Filipp
+      given-names: Jan
+    - family-names: Paul
+      given-names: Protik
+    - family-names: Schneider
+      given-names: Thomas
+  collection-title: "22. ACM ASIA Conference on Computer and Communications Security (ASIACCS'27)"
+  publisher:
+    name: ACM
+  conference:
+    name: "ASIACCS'27"
+    city: Macau
+    country: CN
+    date-start: 2027-07-12
+    date-end: 2027-07-16
+    website: "https://asiaccs2027.cityu.edu.mo"
+  year: 2027
+  month: 7
+  doi: 10.1145/3862624.3872442
+references:
+  - type: software
+    title: "EMP-toolkit: Efficient MultiParty computation toolkit"
+    authors:
+      - family-names: Wang
+        given-names: Xiao
+      - family-names: Malozemoff
+        given-names: Alex J.
+      - family-names: Katz
+        given-names: Jonathan
+    year: 2016
+    url: "https://github.com/emp-toolkit"
+    license: MIT
+  - type: software
+    title: "FLUENT: A Framework for Efficient Mixed-Protocol Semi-Private Function Evaluation"
+    authors:
+      - name: ENCRYPTO
+    year: 2024
+    url: "https://github.com/encryptogroup/FLUENT"
+    repository-code: "https://github.com/encryptogroup/FLUENT"
+    license: MIT
